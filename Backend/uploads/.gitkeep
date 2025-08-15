@@ -1,0 +1,2 @@
+# This file keeps the uploads directory in git while ignoring all uploaded files
+# The uploads folder is needed for the application to work properly
